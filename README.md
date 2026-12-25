@@ -1,5 +1,3 @@
-# Hi, I'm Amro
-
 I build websites for small businesses in the UK.
 
 ## Practice projects
